@@ -1,0 +1,10 @@
+../Radio_NBSB/Src/scan.c:14:13:read_and_print_reg	32	static
+../Radio_NBSB/Src/scan.c:23:6:scan	8	static
+../Radio_NBSB/Src/scan.c:81:6:simple_freq_debug	32	static
+../Radio_NBSB/Src/scan.c:105:6:simple_regs_debug	16	static
+../Radio_NBSB/Src/scan.c:151:6:simple_mod_debug	16	static
+../Radio_NBSB/Src/scan.c:158:6:app_state_debug	16	static
+../Radio_NBSB/Src/scan.c:198:6:simple_misc_debug	24	static
+../Radio_NBSB/Src/scan.c:213:6:simple_irqf_debug	24	static
+../Radio_NBSB/Src/scan.c:243:6:simple_packet_config_debug	24	static
+../Radio_NBSB/Src/scan.c:305:6:simple_to_debug	16	static

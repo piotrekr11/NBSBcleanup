@@ -1,0 +1,6 @@
+../Drivers/CMSIS/Include/core_cm33.h:2378:26:__NVIC_GetPriorityGrouping	4	static
+../Drivers/CMSIS/Include/core_cm33.h:2390:22:__NVIC_EnableIRQ	16	static,ignoring_inline_asm
+../Drivers/CMSIS/Include/core_cm33.h:2587:22:__NVIC_SetPriority	16	static
+../Drivers/CMSIS/Include/core_cm33.h:2634:26:NVIC_EncodePriority	40	static
+../Radio_NBSB/Src/timer.c:11:6:timer_init	16	static
+../Radio_NBSB/Src/timer.c:23:6:timer_reset_100	16	static

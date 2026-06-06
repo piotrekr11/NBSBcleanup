@@ -1,0 +1,12 @@
+../Radio_NBSB/Src/apploops.c:22:6:apploops	15
+../Radio_NBSB/Src/apploops.c:125:6:tx_loop	11
+../Radio_NBSB/Src/apploops.c:201:6:rx_loop	5
+../Radio_NBSB/Src/apploops.c:240:6:interferer_loop	5
+../Radio_NBSB/Src/apploops.c:279:6:rx_on_error	7
+../Radio_NBSB/Src/apploops.c:308:6:tx_on_error	3
+../Radio_NBSB/Src/apploops.c:326:9:set_soft_tx	9
+../Radio_NBSB/Src/apploops.c:356:9:set_soft_rx	9
+../Radio_NBSB/Src/apploops.c:385:6:set_hard_payload_length	2
+../Radio_NBSB/Src/apploops.c:393:6:set_hard_tx	2
+../Radio_NBSB/Src/apploops.c:403:6:set_hard_rx	2
+../Radio_NBSB/Src/apploops.c:415:6:cond_scan	3

@@ -1,0 +1,5 @@
+../Radio_NBSB/Src/channel_sim.c:18:10:prng	4	static
+../Radio_NBSB/Src/channel_sim.c:26:18:sim_adjacent_pos	32	static
+../Radio_NBSB/Src/channel_sim.c:41:13:sim_toggle	24	static
+../Radio_NBSB/Src/channel_sim.c:49:13:sim_error_positions	40	static
+../Radio_NBSB/Src/channel_sim.c:69:6:sim_apply	48	static

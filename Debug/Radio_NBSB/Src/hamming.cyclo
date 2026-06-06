@@ -1,0 +1,4 @@
+../Radio_NBSB/Src/hamming.c:17:16:encode_nibble	1
+../Radio_NBSB/Src/hamming.c:46:16:decode_nibble	2
+../Radio_NBSB/Src/hamming.c:85:9:hamming_encode_block	2
+../Radio_NBSB/Src/hamming.c:104:9:hamming_decode_block	3

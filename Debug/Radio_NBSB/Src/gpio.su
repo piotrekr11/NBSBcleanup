@@ -1,0 +1,12 @@
+../Radio_NBSB/Src/gpio.c:19:6:pin_init_clock	48	static
+../Radio_NBSB/Src/gpio.c:46:6:pin_make_output	40	static
+../Radio_NBSB/Src/gpio.c:86:6:pin_make_alternate	40	static
+../Radio_NBSB/Src/gpio.c:125:6:pin_make_input	40	static
+../Radio_NBSB/Src/gpio.c:148:6:pin_make_analog	40	static
+../Radio_NBSB/Src/gpio.c:161:6:pin_make_undef	16	static
+../Radio_NBSB/Src/gpio.c:178:6:pin_conf_to_hardware	24	static
+../Radio_NBSB/Src/gpio.c:230:9:gpio_init	16	static
+../Radio_NBSB/Src/gpio.c:268:6:pin_init	32	static
+../Radio_NBSB/Src/gpio.c:345:6:pin_set	16	static
+../Radio_NBSB/Src/gpio.c:352:6:pin_reset	16	static
+../Radio_NBSB/Src/gpio.c:361:9:pin_to_exti	16	static

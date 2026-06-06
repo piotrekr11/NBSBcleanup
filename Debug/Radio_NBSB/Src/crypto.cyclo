@@ -1,0 +1,5 @@
+../Radio_NBSB/Src/crypto.c:10:5:crypto_init	2
+../Radio_NBSB/Src/crypto.c:23:13:build_iv	1
+../Radio_NBSB/Src/crypto.c:32:12:aes_ctr_process	2
+../Radio_NBSB/Src/crypto.c:53:5:crypto_encrypt	1
+../Radio_NBSB/Src/crypto.c:58:5:crypto_decrypt	1

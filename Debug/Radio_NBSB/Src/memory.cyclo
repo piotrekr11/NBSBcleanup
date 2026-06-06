@@ -1,0 +1,4 @@
+../Radio_NBSB/Src/memory.c:11:6:buf_init	3
+../Radio_NBSB/Src/memory.c:24:11:buf_append_segment	3
+../Radio_NBSB/Src/memory.c:46:11:buf_get_segment	3
+../Radio_NBSB/Src/memory.c:69:6:buf_confirm	6

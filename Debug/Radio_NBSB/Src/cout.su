@@ -1,0 +1,9 @@
+../Radio_NBSB/Src/cout.c:21:6:print_s	24	static
+../Radio_NBSB/Src/cout.c:34:6:print_lf	8	static
+../Radio_NBSB/Src/cout.c:40:6:print_s_lf	16	static
+../Radio_NBSB/Src/cout.c:48:6:print_su	16	static
+../Radio_NBSB/Src/cout.c:57:6:print_su_lf	16	static
+../Radio_NBSB/Src/cout.c:64:6:print_sh	16	static
+../Radio_NBSB/Src/cout.c:73:6:print_sh_lf	16	static
+../Radio_NBSB/Src/cout.c:80:6:print_reg8_lf	24	static
+../Radio_NBSB/Src/cout.c:89:6:print_hex_buffer	40	static

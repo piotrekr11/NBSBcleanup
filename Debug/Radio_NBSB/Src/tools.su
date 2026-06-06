@@ -1,0 +1,12 @@
+../Radio_NBSB/Src/tools.c:12:6:uint2str	32	static
+../Radio_NBSB/Src/tools.c:44:16:format2groups	32	static
+../Radio_NBSB/Src/tools.c:69:6:uint8_2_bin	40	static
+../Radio_NBSB/Src/tools.c:94:6:uint32_2_bin	72	static
+../Radio_NBSB/Src/tools.c:118:6:uint32_2_hex	24	static
+../Radio_NBSB/Src/tools.c:156:9:bits_2_byte	16	static
+../Radio_NBSB/Src/tools.c:161:9:byte_2_bits	24	static
+../Radio_NBSB/Src/tools.c:174:6:stringcpy	24	static
+../Radio_NBSB/Src/tools.c:185:10:stringlen	24	static
+../Radio_NBSB/Src/tools.c:197:6:fastmemcpy	48	static
+../Radio_NBSB/Src/tools.c:232:9:set_bits_uint8	24	static
+../Radio_NBSB/Src/tools.c:251:9:get_bits_uint8	24	static

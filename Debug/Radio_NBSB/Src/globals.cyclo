@@ -1,0 +1,5 @@
+../Radio_NBSB/Src/globals.c:13:17:globals_tx	9
+../Radio_NBSB/Src/globals.c:47:17:globals_rx	9
+../Radio_NBSB/Src/globals.c:83:10:globals_get_tx_airtime	4
+../Radio_NBSB/Src/globals.c:101:10:globals_get_rx_airtime	4
+../Radio_NBSB/Src/globals.c:119:10:globals_get_airtime	6

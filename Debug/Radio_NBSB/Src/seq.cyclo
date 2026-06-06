@@ -1,0 +1,4 @@
+../Radio_NBSB/Src/seq.c:10:10:seq_next	1
+../Radio_NBSB/Src/seq.c:14:10:seq_get	1
+../Radio_NBSB/Src/seq.c:18:6:seq_reset	1
+../Radio_NBSB/Src/seq.c:23:9:seq_validate	2

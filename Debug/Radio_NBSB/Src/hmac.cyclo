@@ -1,0 +1,2 @@
+../Radio_NBSB/Src/hmac.c:14:5:hmac_compute	2
+../Radio_NBSB/Src/hmac.c:39:5:hmac_verify	4

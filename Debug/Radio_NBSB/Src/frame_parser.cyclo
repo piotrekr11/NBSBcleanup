@@ -1,0 +1,6 @@
+../Radio_NBSB/Src/frame_parser.c:18:17:crc32_hw	2
+../Radio_NBSB/Src/frame_parser.c:30:13:deserialize_payload	1
+../Radio_NBSB/Src/frame_parser.c:40:13:frame_parser_print_tc	1
+../Radio_NBSB/Src/frame_parser.c:60:6:frame_parser_init	2
+../Radio_NBSB/Src/frame_parser.c:66:6:frame_parser_reset	2
+../Radio_NBSB/Src/frame_parser.c:72:6:frame_parser_parse	13
